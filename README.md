@@ -1,10 +1,6 @@
-
-Replace the right-hand side with a `<pre>` block too:
-
-```html
 <table>
 <tr>
-<td width="48%" valign="top">
+<td valign="top">
 
 <pre>
                       .:-=++++==:.                        
@@ -38,7 +34,8 @@ Replace the right-hand side with a `<pre>` block too:
 </pre>
 
 </td>
-<td width="52%" valign="top">
+
+<td valign="top">
 
 <pre>
 adam@github
