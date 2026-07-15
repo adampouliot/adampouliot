@@ -1,3 +1,7 @@
+
+Replace the right-hand side with a `<pre>` block too:
+
+```html
 <table>
 <tr>
 <td width="48%" valign="top">
@@ -21,7 +25,8 @@
                      :#@@@@@@@@@@%-                       
                       .+@@@@@@@@#:                        
                         -*%%%%*=.                         
-                          .::.                                                                                                                             
+                          .::.                            
+
     ...     ..:.     ....     ..........     .:::.        
    .#%%.  -#%%+.    *@@@%:   -@@@@@@@@@@: :+#@@@@@%*-     
    .#%%. +%@#:     =@@%@@#    ...#@@*... =%@%+-::=#@@*    
@@ -35,7 +40,7 @@
 </td>
 <td width="52%" valign="top">
 
-```text
+<pre>
 adam@github
 ────────────────────────────────
 Location     College Park, Maryland
@@ -62,7 +67,7 @@ Contact
 GitHub       github.com/adampouliot54
 Email        adampouliot54@gmail.com
 Website      katohousing.com
-```
+</pre>
 
 </td>
 </tr>
